@@ -35,7 +35,7 @@ Hides the right column and floating controls, widens the reading column, tighten
 
 - Grants: `GM_addStyle`
 - Source: [`X/XReadingEnhance.user.js`](X/XReadingEnhance.user.js)
-- Check after install: home, profile, and post detail pages at 1280, 1440, and 1920 pixels; click a Following button and confirm that the account is unfollowed without a second click
+- After installing, check home, profile, and post detail pages at 1280, 1440, and 1920 pixels. To test auto-confirmation, click Following on an account you intend to unfollow. The script should confirm the unfollow dialog without a second click.
 
 ### 2Libra V2EX-style Two-column Layout
 
@@ -43,7 +43,7 @@ Reworks 2Libra into an approximately 805 px main column plus a 270 px sidebar. I
 
 - Grants: `GM_addStyle`
 - Source: [`2libra/TwoColumnPolish.user.js`](2libra/TwoColumnPolish.user.js)
-- Check after install: home, topic composer, and topic detail pages at 1440 and 1920 pixels, plus 375 and 768 pixel responsive widths
+- After installing, check home, topic composer, and topic detail pages at 1440 and 1920 pixels, plus 375 and 768 pixel widths. Switch between light and dark mode and hard-refresh in each mode. Check that the page uses the selected colors when it loads.
 
 ### V2EX Polish snapshot
 
