@@ -17,10 +17,6 @@
 
 This repository keeps personal Tampermonkey and Violentmonkey scripts in plain JavaScript. Each script has one site or one clear job. The `.user.js` source is also the installable artifact, so there is no build step or package manager.
 
-## Tags
-
-`tampermonkey` `violentmonkey` `userscript` `javascript` `browser-customization` `ui-polish` `2libra` `v2ex` `x-twitter`
-
 ## Scripts
 
 > [!WARNING]

@@ -17,10 +17,6 @@
 
 这个仓库用原生 JavaScript 管理个人 Tampermonkey 和 Violentmonkey 脚本。每个脚本只对应一个站点或一个明确用途，`.user.js` 源文件就是安装产物，不需要构建工具或包管理器。
 
-## 标签
-
-`tampermonkey` `violentmonkey` `userscript` `javascript` `browser-customization` `ui-polish` `2libra` `v2ex` `x-twitter`
-
 ## 脚本索引
 
 > [!WARNING]
