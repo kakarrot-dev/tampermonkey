@@ -23,6 +23,9 @@ This repository keeps personal Tampermonkey and Violentmonkey scripts in plain J
 
 ## Scripts
 
+> [!WARNING]
+> With **X Reading Enhance** enabled, clicking **Following** unfollows the account without a second click.
+
 | Script | Type | Matches | Version | Install |
 | --- | --- | --- | --- | --- |
 | X Reading Enhance | Original | `x.com`, `twitter.com` | `0.3.0` | [Install raw script](https://raw.githubusercontent.com/kakarrot-dev/tampermonkey/main/X/XReadingEnhance.user.js) |

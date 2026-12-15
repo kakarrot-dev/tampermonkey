@@ -23,6 +23,9 @@
 
 ## 脚本索引
 
+> [!WARNING]
+> 启用 **X 阅读增强** 后，点击“正在关注”就会取消关注该账号，脚本会自动确认。
+
 | 脚本 | 类型 | 匹配站点 | 版本 | 安装 |
 | --- | --- | --- | --- | --- |
 | X 阅读增强 | 自有脚本 | `x.com`、`twitter.com` | `0.3.0` | [安装原始脚本](https://raw.githubusercontent.com/kakarrot-dev/tampermonkey/main/X/XReadingEnhance.user.js) |
