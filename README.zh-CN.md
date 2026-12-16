@@ -7,9 +7,9 @@
   <p>
     <a href="https://www.tampermonkey.net/"><img src="https://img.shields.io/badge/Tampermonkey-compatible-b7791f?style=flat-square" alt="兼容 Tampermonkey"></a>
     <a href="https://violentmonkey.github.io/"><img src="https://img.shields.io/badge/Violentmonkey-compatible-2c6f75?style=flat-square" alt="兼容 Violentmonkey"></a>
-    <img src="https://img.shields.io/badge/JavaScript-ES2018%2B-29271d?style=flat-square" alt="JavaScript ES2018+">
-    <img src="https://img.shields.io/badge/userscripts-3-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="3 个用户脚本">
-    <img src="https://img.shields.io/badge/build-none-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="无需构建">
+    <a href="#开发"><img src="https://img.shields.io/badge/JavaScript-ES2018%2B-29271d?style=flat-square" alt="JavaScript ES2018+"></a>
+    <a href="#脚本索引"><img src="https://img.shields.io/badge/userscripts-3-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="3 个用户脚本"></a>
+    <a href="#安装"><img src="https://img.shields.io/badge/build-none-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="无需构建"></a>
   </p>
 </div>
 

@@ -7,9 +7,9 @@
   <p>
     <a href="https://www.tampermonkey.net/"><img src="https://img.shields.io/badge/Tampermonkey-compatible-b7791f?style=flat-square" alt="Tampermonkey compatible"></a>
     <a href="https://violentmonkey.github.io/"><img src="https://img.shields.io/badge/Violentmonkey-compatible-2c6f75?style=flat-square" alt="Violentmonkey compatible"></a>
-    <img src="https://img.shields.io/badge/JavaScript-ES2018%2B-29271d?style=flat-square" alt="JavaScript ES2018+">
-    <img src="https://img.shields.io/badge/userscripts-3-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="3 userscripts">
-    <img src="https://img.shields.io/badge/build-none-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="No build step">
+    <a href="#development"><img src="https://img.shields.io/badge/JavaScript-ES2018%2B-29271d?style=flat-square" alt="JavaScript ES2018+"></a>
+    <a href="#scripts"><img src="https://img.shields.io/badge/userscripts-3-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="3 userscripts"></a>
+    <a href="#installation"><img src="https://img.shields.io/badge/build-none-f5f3e9?style=flat-square&amp;labelColor=403d36" alt="No build step"></a>
   </p>
 </div>
 
