@@ -86,4 +86,4 @@ No repository-wide license has been declared for the original scripts yet. The b
 
 ## Visual identity
 
-The repository logo and banner use the [Claude Cream](https://github.com/kakarrot-dev/claude-cream) palette: warm cream surfaces, ink text, amber accents, and restrained teal. Both assets are stored in [`assets/`](assets/).
+The repository logo and banner use [Inkshade](https://github.com/kakarrot-dev/inkshade)’s palette of warm cream, ink, amber, and muted teal. Both assets are stored in [`assets/`](assets/).

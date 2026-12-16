@@ -86,4 +86,4 @@
 
 ## 视觉设计
 
-仓库 Logo 和横幅使用 [Claude Cream](https://github.com/kakarrot-dev/claude-cream) 配色，包括暖米色表面、墨色文字、琥珀强调色和克制的青绿色。两项资源保存在 [`assets/`](assets/)。
+仓库 Logo 和横幅使用 [Inkshade](https://github.com/kakarrot-dev/inkshade) 的配色，包括暖米色表面、墨色文字、琥珀强调色和克制的青绿色。两项资源保存在 [`assets/`](assets/)。
